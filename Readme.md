@@ -1,3 +1,12 @@
+==========Agregado para tu lista de comandos de "Emergencia":
+
+git remote remove origin: Elimina la conexión con el servidor actual para poder reconfigurarla.
+
+git branch -M main: Renombra la rama actual a "main" de forma forzada (útil para estandarizar con GitHub).
+
+git remote -v: (Repaso) Úsalo siempre antes de un push para ver si la URL que aparece es la correcta.
+
+
 =============== Comandos Básicos de Git Bash ================
 
 git init: Inicializa un nuevo repositorio de Git en la carpeta actual.
