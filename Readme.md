@@ -64,4 +64,4 @@ git clean -n: Hace un "simulacro" de limpieza; te dice qué archivos que no est�
 
 git clean -fd: Borra archivos y carpetas que no están siendo rastreados por Git (muy útil para limpiar basura después de una compilación).
 
-git remote prune origin: Elimina de tu lista local las ramas "fantasma" que ya fueron borradas en el servidor remoto.
+git remote prune origin: Elimina de tu lista local las ramas "fantasma" que ya fueron borradas en el servidor remoto
